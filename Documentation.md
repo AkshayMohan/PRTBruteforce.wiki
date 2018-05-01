@@ -1,4 +1,4 @@
-# Compiling
+# **Compiling**
 - Generate an object code of bruteforce.c. Using gcc;
 
 `gcc -c bruteforce.c`
@@ -7,13 +7,22 @@
 
 `gcc -o your_code.out your_code.c bruteforce.o`
 ***
-# Flags
+# **BRUTEFORCE_HANDLE** - Structure
+- `bfText` - Text that undergoes bruteforce.
+- `bfData` - Array consisting of characters to be included on bruteforce attempts.
+- `bflastChar` - Bruteforce terminating character.
+- `bfmaxLen` - Maximum length of bruteforce (`bfText`).
+- `bfCurrIdx` - Current index in `bfData` for each character in `bfText`.
+- `bfUpdIdx` - Index in `bfText` that gets or from where update occurs.
+***
+
+# **Flags**
 - `BF_FLAG_UPPERCASE` - All upper-case characters.
 - `BF_FLAG_LOWERCASE` - All lower-case characters.
 - `BF_FLAG_DIGITS` - Digits.
 - `BF_FLAG_SYMBOLS` - Other symbols.
 
-- ## Custom defines
+- ## **Custom defines**
     - `BF_FLAG_LETTERS` - Alphabets, both uppercase and lowercase.
     - `BF_FLAG_ALPHANUM` - Alphabets, along with digits.
     - `BF_FLAG_ALPHANUMERIC` - Same as `BF_FLAG_ALPHANUM`.
@@ -24,7 +33,7 @@
     - `BF_FLAG_UPPERCASE | BF_FLAG_LOWERCASE | BF_FLAG_SYMBOLS` - Includes all uppercase and lowercase alphabets as well as symbols.
 ***
 
-# Functions
+# **Functions**
 ### bruteforce_init
 - **Description**:
     - Initializes bruteforce handler with given specification.
@@ -61,5 +70,5 @@
 - **Return value**:
     - `None` - This function does not return any value.
 ***
-# Examples
+# **Examples**
 Examples can be found under [Examples folder](https://github.com/AkshayMohan/PRTBruteforce/tree/master/Examples).
