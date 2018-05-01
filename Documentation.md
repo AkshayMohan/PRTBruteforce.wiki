@@ -51,7 +51,7 @@
 
 ### bruteforce_update
 - **Description**:
-    - Updates the bfText in given bruteforce handler.
+    - Updates the `bfText` in given bruteforce handler.
 - **Parameters**:
 
     - `BRUTEFORCE_HANDLE *bfHandle` - Bruteforce handler.
