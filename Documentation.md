@@ -44,7 +44,7 @@
    - `BRUTEFORCE_FLAGS flags` - [Flags](https://github.com/AkshayMohan/PRTBruteforce/wiki/_new#flags) that determine what type of characters should be used. Use `BF_FLAG_CUSTOM` to use custom character set.
    - `char *data` - Data or character set containing bruteforce characters. Set `NULL` to use the default character set.
    - `char *startString` - String from where bruteforce should be started. Set `NULL` to start from beginning (first chararcter from bfData(character set)).
-- ** Return value**:
+- Return value:
     - `1` - On *success*.
     - `0` - On *failure*.
 ***
